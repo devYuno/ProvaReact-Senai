@@ -4,7 +4,9 @@
 Competências: Identificar o conceito do useEffect, reconhecer a sintaxe do
 useEffect.
 
-R: Nada acontece, pois ele reconhece a dependencia da mesma forma
+R: Quando não passa o parametro [], o useEffect fica sem dependencia, então ele
+entra em looping. Com o parametro [], ele renderiza apenas se houver atualização
+na pagina.
 
 -----------------------------------------------------------------------------
 
