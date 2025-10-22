@@ -1,0 +1,36 @@
+-----------------------------------------------------------------------------
+
+1) O que acontece se você não passar o segundo parâmetro ([]) no useEffect?
+Competências: Identificar o conceito do useEffect, reconhecer a sintaxe do
+useEffect.
+
+R: Nada acontece, pois ele reconhece a dependencia da mesma forma
+
+-----------------------------------------------------------------------------
+
+2)Explique o conceito de props no React. Por que é importante que
+componentes recebam dados através das props?
+Competências: Identificar o uso de propriedades no React e indicar exemplos
+de aplicação de propriedades.
+
+R: Para tornar o componente flexivel e ele possa ser reutilizado, por exemplo,
+se eu fizer um cracha, não posso fazer um componente pra cada pessoa, eu usaria
+as props para reutilizar o componente.
+
+-----------------------------------------------------------------------------
+
+3)O que o TailwindCSS oferece de vantagem em relação ao CSS tradicional?
+Competências: Reconhecer o uso e vantagens de framework em relação ao
+desenvolvimento da linguagem padrão.
+
+R: Organizar o codigo para que ele fique mais limpo e utilizar um padrão (com
+a paleta de cores que o tailwind oferece, nos podemos definir um padrão sem dispersar muito
+dos tons).
+
+-----------------------------------------------------------------------------
+
+4)Identifique o problema no código abaixo e marque a alternativa que exibe o
+problema do código.
+
+R: 
+-----------------------------------------------------------------------------
